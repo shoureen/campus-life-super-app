@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Events | THE HIVE</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Our custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    
+<!-- HEADER -->
+<header class="site-header">
+    <div class="container">
+        <a class="brand hive-brand" href="index.html">
+            <span class="hive-logo">🐝</span>
+            <span class="hive-name">
+                <strong>THE HIVE<span class="brand-dot">.</span></strong>
+                <small>Your Campus. Your Community.</small>
+            </span>
+        </a>
+    </div>
+</header>
+
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-lg navbar-light campus-navbar">
+    <div class="container">
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavigation"
+                aria-controls="mainNavigation"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavigation">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="events.html">Campus Events</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="dining.html">Dining</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="map.html">Campus Map</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="help.html">Help & Support</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+   
+<!-- EVENTS PAGE BANNER -->
+<section class="events-banner">
+    <div class="container">
+        <span class="events-tag">🐝 THE HIVE COMMUNITY</span>
+
+        <h1>What's Happening<br>on Campus?</h1>
+
+        <p>
+            Discover campus activities, student events, and
+            opportunities to connect with the Hornet community.
+        </p>
+
+        <a href="#upcoming-events" class="events-banner-btn">
+            Explore Events →
+        </a>
+    </div>
+</section>
+
+
+    <!-- Events Section -->
+    <section class="section-padding" id="upcoming-events">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">GET INVOLVED</p>
+                <h2>Campus Events</h2>
+                <p>Find something exciting to do around campus.</p>
+            </div>
+
+            <!-- Event Filter -->
+            <div class="row justify-content-center mb-4">
+                <div class="col-md-5">
+
+                    <label for="eventFilter" class="form-label fw-bold">
+                        Filter events by category
+                    </label>
+
+                    <select id="eventFilter" class="form-select">
+                        <option value="all">All Events</option>
+                        <option value="social">Social</option>
+                        <option value="academic">Academic</option>
+                        <option value="sports">Sports</option>
+                        <option value="club">Clubs & Organizations</option>
+                    </select>
+
+                </div>
+            </div>
+
+            <!-- Event Cards -->
+            <div class="row g-4" id="eventList">
+
+                <div class="col-md-6 col-lg-4 event-card"
+                     data-category="social">
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🎉</div>
+                        <p class="eyebrow">SOCIAL</p>
+                        <h3>Campus Social Activities</h3>
+                        <p>
+                            Find opportunities to meet other students
+                            and enjoy campus life.
+                        </p>
+                        <a href="https://www.lynchburg.edu/events/"
+                           target="_blank" rel="noopener noreferrer">
+                            Explore University Events →
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="col-md-6 col-lg-4 event-card"
+                     data-category="academic">
+
+                    <div class="feature-card">
+                        <div class="feature-icon">📚</div>
+                        <p class="eyebrow">ACADEMIC</p>
+                        <h3>Academic Opportunities</h3>
+                        <p>
+                            Discover academic activities, workshops,
+                            lectures, and learning opportunities.
+                        </p>
+                        <a href="https://www.lynchburg.edu/events/"
+                           target="_blank" rel="noopener noreferrer">
+                            View University Calendar →
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="col-md-6 col-lg-4 event-card"
+                     data-category="sports">
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🏆</div>
+                        <p class="eyebrow">SPORTS</p>
+                        <h3>Hornet Athletics</h3>
+                        <p>
+                            Keep up with Hornet athletics and
+                            university sporting events.
+                        </p>
+                        <a href="https://www.lynchburgsports.com/"
+                           target="_blank" rel="noopener noreferrer">
+                            Visit Hornet Athletics →
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="col-md-6 col-lg-4 event-card"
+                     data-category="club">
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🤝</div>
+                        <p class="eyebrow">CLUBS & ORGANIZATIONS</p>
+                        <h3>Student Organizations</h3>
+                        <p>
+                            Get involved, meet new people, and
+                            explore student organizations.
+                        </p>
+                        <a href="https://www.lynchburg.edu/student-life/"
+                           target="_blank" rel="noopener noreferrer">
+                            Explore Student Life →
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p id="noEventsMessage" class="text-center mt-4"
+               role="status" hidden>
+                No events found in this category.
+            </p>
+
+            <!-- Official Calendar -->
+            <div class="text-center mt-5">
+                <h3>Looking for more events?</h3>
+                <p>
+                    Visit the official University of Lynchburg
+                    events calendar for current event dates and details.
+                </p>
+
+                <a href="https://www.lynchburg.edu/events/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-primary btn-lg">
+                    Official Events Calendar
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p><strong>Campus Life | University of Lynchburg</strong></p>
+            <p>Explore. Connect. Experience Hornet Life.</p>
+            <p>&copy; 2026 Campus Life Student Project</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Our JavaScript -->
+    <script src="js/script.js"></script>
+
+    
+</body>
+</html>

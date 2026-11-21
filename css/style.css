@@ -1,0 +1,1191 @@
+
+/* UNIVERSITY OF LYNCHBURG CAMPUS LIFE */
+
+:root {
+    --hornet-red: #EA0029;
+    --dark-red: #A50034;
+    --dark: #222222;
+    --light-gray: #f5f5f5;
+    --white: #ffffff;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--dark);
+    margin: 0;
+    background-color: var(--white);
+}
+
+/* HEADER */
+
+.site-header {
+    padding: 18px 0;
+    background-color: white;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--dark);
+    text-decoration: none;
+}
+
+.brand:hover {
+    color: var(--hornet-red);
+}
+
+.brand-mark {
+    background-color: var(--hornet-red);
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.brand strong,
+.brand small {
+    display: block;
+}
+
+.brand strong {
+    font-size: 20px;
+}
+
+.brand small {
+    color: #666;
+    font-size: 12px;
+}
+
+/* NAVIGATION */
+
+.campus-navbar {
+    background-color: var(--dark);
+}
+
+.campus-navbar .nav-link {
+    color: white;
+    padding: 14px 18px !important;
+}
+
+.campus-navbar .nav-link:hover,
+.campus-navbar .nav-link.active {
+    color: white;
+    background-color: var(--hornet-red);
+    border-radius: 5px;
+}
+
+/* HERO */
+
+.hero-section {
+    background: linear-gradient(110deg, #85001f, #EA0029);
+    color: white;
+    padding: 100px 0;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.eyebrow {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: var(--dark-red);
+}
+
+/* SECTIONS */
+
+.section-padding {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2,
+.announcement-section h2 {
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+/* FEATURE CARDS */
+
+.feature-card {
+    height: 100%;
+    padding: 28px;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+}
+
+.feature-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.feature-card p {
+    color: #666;
+    min-height: 70px;
+}
+
+.feature-card a {
+    color: var(--hornet-red);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.feature-card a:hover {
+    text-decoration: underline;
+}
+
+/* ANNOUNCEMENTS */
+
+.announcement-section {
+    background-color: var(--light-gray);
+}
+
+/* BUTTONS */
+
+.btn-primary {
+    background-color: var(--hornet-red);
+    border-color: var(--hornet-red);
+}
+
+.btn-primary:hover {
+    background-color: var(--dark-red);
+    border-color: var(--dark-red);
+}
+
+/* FOOTER */
+
+.site-footer {
+    background-color: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.site-footer p {
+    margin: 8px 0;
+}
+
+.site-footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.site-footer a:hover {
+    color: #ff9bad;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 65px 0;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .section-padding {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .feature-card p {
+        min-height: auto;
+    }
+}
+
+/* Solutions Center button - keep text visible */
+.solution-center-link {
+    background-color: #EA0029;
+    color: #FFFFFF !important;
+    opacity: 1;
+    visibility: visible;
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 15px 30px;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.solution-center-link:hover {
+    background-color: #A50034;
+    color: #FFFFFF !important;
+}
+
+
+/* =========================================
+   CAMPUS LIFE SUPER APP - MODERN REDESIGN
+   University of Lynchburg
+========================================= */
+
+/* 1. COLOR PALETTE */
+
+:root {
+    --hornet-red: #EA0029;
+    --dark-red: #A50034;
+    --soft-red: #FCE8EC;
+    --cream: #FAF8F5;
+    --light-pink: #FFF3F5;
+    --white: #FFFFFF;
+    --dark-text: #292929;
+    --gray-text: #6B7280;
+    --light-gray: #F1F1F1;
+    --border-color: #EAE5E2;
+    --shadow: 0 8px 28px rgba(40, 30, 30, 0.07);
+}
+
+/* 2. GLOBAL STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--dark-text);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+    margin: 0;
+}
+
+h1, h2, h3, h4, h5 {
+    color: var(--dark-text);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+p {
+    color: var(--gray-text);
+}
+
+a {
+    transition: all 0.25s ease;
+}
+
+/* 3. NAVIGATION BAR */
+
+header {
+    background-color: var(--white);
+}
+
+.navbar {
+    background-color: var(--white) !important;
+    padding: 16px 5%;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.04);
+}
+
+.navbar-brand,
+.brand {
+    color: var(--hornet-red) !important;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.navbar .nav-link {
+    color: var(--dark-text) !important;
+    font-weight: 600;
+    padding: 10px 14px !important;
+    border-radius: 8px;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--hornet-red) !important;
+    background-color: var(--soft-red);
+}
+
+/* 4. HERO SECTIONS */
+
+.hero {
+    background: linear-gradient(135deg, #FFF3F5, #FAF8F5);
+    padding: 85px 25px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.15rem;
+    max-width: 720px;
+    margin: 0 auto 25px;
+}
+
+/* 5. SECTIONS */
+
+section {
+    padding: 65px 20px;
+}
+
+section h2 {
+    margin-bottom: 25px;
+}
+
+.container {
+    max-width: 1180px;
+}
+
+/* 6. FEATURE CARDS */
+
+.feature-card,
+.card {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover,
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 35px rgba(40, 30, 30, 0.11);
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.card-title {
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.card-text {
+    color: var(--gray-text);
+}
+
+/* 7. IMAGES */
+
+.card img,
+.feature-card img {
+    width: 100%;
+    object-fit: cover;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* 8. BUTTONS */
+
+.btn,
+button {
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.btn-danger,
+.btn-primary,
+.btn-red {
+    background-color: var(--hornet-red);
+    border-color: var(--hornet-red);
+    color: var(--white);
+}
+
+.btn-danger:hover,
+.btn-primary:hover,
+.btn-red:hover {
+    background-color: var(--dark-red);
+    border-color: var(--dark-red);
+    transform: translateY(-2px);
+}
+
+.btn-outline-danger {
+    color: var(--hornet-red);
+    border-color: var(--hornet-red);
+}
+
+.btn-outline-danger:hover {
+    background-color: var(--hornet-red);
+    color: var(--white);
+}
+
+/* 9. ANNOUNCEMENTS AND INFO BOXES */
+
+.announcement,
+.alert {
+    background-color: var(--light-pink);
+    border: 1px solid #F5D5DC;
+    border-radius: 14px;
+    padding: 22px;
+}
+
+/* 10. FORMS */
+
+input,
+select,
+textarea,
+.form-control,
+.form-select {
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 12px 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--hornet-red);
+    box-shadow: 0 0 0 3px rgba(234, 0, 41, 0.1);
+}
+
+/* 11. FAQ ACCORDION */
+
+.accordion-item {
+    border: 1px solid var(--border-color);
+    border-radius: 12px !important;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.accordion-button {
+    font-weight: 600;
+    background-color: var(--white);
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--hornet-red);
+    background-color: var(--soft-red);
+    box-shadow: none;
+}
+
+/* 12. FOOTER */
+
+footer {
+    background-color: #292929;
+    color: var(--white);
+    padding: 35px 20px;
+    text-align: center;
+}
+
+footer p {
+    color: #E5E5E5;
+    margin-bottom: 5px;
+}
+
+footer a {
+    color: var(--white);
+}
+
+/* 13. RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 18px;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    section {
+        padding: 45px 16px;
+    }
+
+    .navbar {
+        padding: 12px 16px;
+    }
+
+    .card-body {
+        padding: 18px;
+    }
+}
+
+/* 14. ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--hornet-red);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
+
+/* =====================================
+   THE HIVE - HOMEPAGE REDESIGN
+===================================== */
+
+/* New brand identity */
+.hive-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.hive-mark {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #EA0029;
+    color: white;
+    border-radius: 14px;
+    font-size: 24px;
+    font-weight: 800;
+    box-shadow: 0 5px 14px rgba(234, 0, 41, 0.16);
+}
+
+.hive-name {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.hive-name strong {
+    color: #292929;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+.hive-name small {
+    color: #777;
+    font-size: 11px;
+    font-weight: 500;
+    margin-top: 4px;
+}
+
+/* Main hero */
+.hero {
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    text-align: left;
+    padding: 90px max(7%, calc((100% - 1180px) / 2));
+    background:
+        linear-gradient(
+            90deg,
+            rgba(28, 25, 25, 0.82) 0%,
+            rgba(28, 25, 25, 0.55) 55%,
+            rgba(28, 25, 25, 0.12) 100%
+        ),
+        url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=2000&q=85")
+        center/cover no-repeat;
+    border-radius: 0;
+}
+
+.hero h1 {
+    color: #FFFFFF;
+    max-width: 680px;
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+    line-height: 1.08;
+    letter-spacing: -2px;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    color: #F5F1EF;
+    max-width: 560px;
+    font-size: 1.15rem;
+    margin: 0 0 30px;
+}
+
+.hero .btn {
+    padding: 13px 24px;
+    border-radius: 9px;
+    margin-right: 8px;
+}
+
+/* Homepage section heading */
+section h2 {
+    letter-spacing: -0.7px;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+
+section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+/* Feature cards */
+.feature-card,
+.card {
+    border: 1px solid #EEE8E4;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(40, 30, 30, 0.055);
+}
+
+.feature-card:hover,
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 16px 35px rgba(40, 30, 30, 0.10);
+}
+
+/* Small red accent */
+.section-label {
+    color: #C00032;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Mobile hero */
+@media (max-width: 768px) {
+    .hero {
+        min-height: 460px;
+        padding: 65px 24px;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 2.7rem;
+    }
+
+    .hive-mark {
+        width: 42px;
+        height: 42px;
+    }
+}
+
+/* =================================
+   THE HIVE - CREATIVE BRAND DESIGN
+================================= */
+
+.site-header {
+    background: #FFFFFF;
+    padding: 17px 0;
+    border-bottom: 1px solid #F0E7E5;
+}
+
+.hive-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    text-decoration: none;
+}
+
+.hive-logo {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #FFF0F2;
+    border: 1px solid #F8D9DF;
+    border-radius: 17px;
+    font-size: 30px;
+    box-shadow: 0 5px 15px rgba(165, 0, 52, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.hive-brand:hover .hive-logo {
+    transform: rotate(-8deg) scale(1.08);
+}
+
+.hive-name {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.hive-name strong {
+    font-size: 22px;
+    font-weight: 850;
+    letter-spacing: 2px;
+    color: #292929;
+}
+
+.brand-dot {
+    color: #EA0029;
+}
+
+.hive-name small {
+    color: #858080;
+    font-size: 11px;
+    letter-spacing: 0.6px;
+}
+
+@media (max-width: 576px) {
+    .hive-logo {
+        width: 47px;
+        height: 47px;
+        font-size: 25px;
+    }
+
+    .hive-name strong {
+        font-size: 19px;
+    }
+}
+
+
+/* =========================================
+   THE HIVE - PREMIUM HERO SECTION
+========================================= */
+
+.hero-section {
+    position: relative;
+    min-height: 590px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+    background-image: url("https://www.lynchburg.edu/wp-content/uploads/2022/08/RS54122_20230822-097-lpr-480x320.jpg");
+
+    background-size: cover;
+    background-position: center 45%;
+    background-repeat: no-repeat;
+}
+
+/* Dark overlay for readable text */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(25, 24, 24, 0.82) 0%,
+        rgba(25, 24, 24, 0.60) 48%,
+        rgba(25, 24, 24, 0.12) 100%
+    );
+}
+
+.hero-container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content {
+    max-width: 690px;
+    padding: 85px 0;
+}
+
+/* Small university label */
+.hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero-dot {
+    width: 9px;
+    height: 9px;
+    background: #EA0029;
+    border-radius: 50%;
+}
+
+/* Main heading */
+.hero-content h1 {
+    color: #FFFFFF;
+    font-size: clamp(42px, 6vw, 72px);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -2px;
+    margin-bottom: 24px;
+}
+
+.hero-content h1 span {
+    color: #FFD9E0;
+}
+
+/* Description */
+.hero-content > p {
+    color: #F5F1EF;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.hero-btn-primary,
+.hero-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px 23px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.hero-btn-primary {
+    background: #EA0029;
+    color: #FFFFFF;
+    border: 1px solid #EA0029;
+}
+
+.hero-btn-primary:hover {
+    background: #A50034;
+    color: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+.hero-btn-secondary {
+    background: rgba(255, 255, 255, 0.12);
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(8px);
+}
+
+.hero-btn-secondary:hover {
+    background: #FFFFFF;
+    color: #292929;
+    transform: translateY(-3px);
+}
+
+/* Bottom caption */
+.hero-caption {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #FFFFFF;
+    font-size: 13px;
+    margin-top: 40px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 530px;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding: 65px 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+        letter-spacing: -1px;
+    }
+
+    .hero-content > p {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-btn-primary,
+    .hero-btn-secondary {
+        width: 100%;
+    }
+}
+
+/* =================================
+   HOMEPAGE QUICK LINKS
+================================= */
+
+.section-padding {
+    padding-top: 85px;
+    padding-bottom: 85px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.section-heading .eyebrow,
+.announcement-section .eyebrow {
+    color: #EA0029;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2,
+.announcement-section h2 {
+    color: #292929;
+    font-size: clamp(28px, 4vw, 38px);
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.section-heading > p:last-child {
+    color: #6B7280;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Feature cards */
+
+.feature-card {
+    height: 100%;
+    min-height: 265px;
+    padding: 30px 24px;
+    background: #FFFFFF;
+    border: 1px solid #F0E5E7;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(50, 30, 30, 0.04);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(165, 0, 52, 0.12);
+    border-color: #F3B8C5;
+}
+
+.feature-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FCE8EC;
+    border-radius: 16px;
+    font-size: 27px;
+    margin-bottom: 23px;
+}
+
+.feature-card h3 {
+    color: #292929;
+    font-size: 19px;
+    font-weight: 750;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #6B7280;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 48px;
+}
+
+.feature-card a {
+    display: inline-block;
+    color: #C00035;
+    font-size: 14px;
+    font-weight: 750;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.feature-card a:hover {
+    color: #EA0029;
+    text-decoration: underline;
+}
+
+/* Campus announcement section */
+
+.announcement-section {
+    background: #FFF1F3;
+    text-align: center;
+}
+
+.announcement-section .container {
+    max-width: 850px;
+}
+
+.announcement-section p:not(.eyebrow) {
+    color: #6B7280;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0 auto 25px;
+}
+
+.announcement-section .btn {
+    background: #EA0029;
+    border-color: #EA0029;
+    border-radius: 9px;
+    padding: 13px 24px;
+    font-weight: 700;
+}
+
+.announcement-section .btn:hover {
+    background: #A50034;
+    border-color: #A50034;
+}
+
+/* =================================
+   THE HIVE NAVIGATION
+================================= */
+
+.campus-navbar {
+    background: #FFF3F5 !important;
+    min-height: 65px;
+    padding: 10px 0;
+    border-top: 1px solid #F3E5E8;
+    border-bottom: 1px solid #F3E5E8;
+}
+
+.campus-navbar .navbar-nav {
+    gap: 35px;
+}
+
+.campus-navbar .nav-link {
+    color: #292929 !important;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 10px 5px !important;
+    transition: color 0.2s ease;
+}
+
+.campus-navbar .nav-link:hover,
+.campus-navbar .nav-link.active {
+    color: #EA0029 !important;
+}
+
+.campus-navbar .nav-link.active {
+    border-bottom: 2px solid #EA0029;
+}
+
+.campus-navbar .navbar-toggler {
+    border-color: #EA0029;
+}
+
+.campus-navbar .navbar-toggler-icon {
+    filter: invert(15%) sepia(95%) saturate(6000%)
+            hue-rotate(340deg) brightness(90%);
+}
+
+/* =================================
+   EVENTS PAGE BANNER
+================================= */
+
+.events-banner {
+    position: relative;
+    padding: 95px 0;
+    background: linear-gradient(
+        120deg,
+        #4A071B,
+        #A50034,
+        #EA0029
+    );
+    color: white;
+    overflow: hidden;
+}
+
+.events-banner::after {
+    content: "🐝";
+    position: absolute;
+    right: 9%;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 150px;
+    opacity: 0.12;
+}
+
+.events-banner .container {
+    position: relative;
+    z-index: 1;
+}
+
+.events-tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.events-banner h1 {
+    font-size: clamp(38px, 5vw, 60px);
+    font-weight: 800;
+    line-height: 1.12;
+    margin-bottom: 20px;
+}
+
+.events-banner p {
+    max-width: 570px;
+    color: #FFE8ED;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.events-banner-btn {
+    display: inline-block;
+    padding: 14px 24px;
+    background: white;
+    color: #A50034;
+    border-radius: 9px;
+    font-weight: 750;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.events-banner-btn:hover {
+    background: #FFE8ED;
+    color: #A50034;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+    .events-banner {
+        padding: 70px 0;
+    }
+
+    .events-banner::after {
+        right: 3%;
+        font-size: 85px;
+    }
+}
