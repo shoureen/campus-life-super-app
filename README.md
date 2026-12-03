@@ -86,6 +86,13 @@ The project uses Bootstrap through its CDN and Leaflet for the interactive map. 
 **Institution:** University of Lynchburg  
 **Project Type:** Web Development Final Project
 
+
+## Accessibility and Testing
+
+- Used semantic HTML elements to organize page content.
+- Added accessible labels to navigation and form controls.
+- Included responsive CSS for desktop, tablet, and mobile screens.
+- Tested navigation and interactive features across the website.
 ---
 
 *THE HIVE — One community. Endless possibilities.* 🐝
