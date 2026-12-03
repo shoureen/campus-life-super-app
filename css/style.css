@@ -1189,3 +1189,256 @@ section {
         font-size: 85px;
     }
 }
+
+/* =====================================
+   LIVE CAMPUS WEATHER
+===================================== */
+
+.weather-section {
+    background: #FAF8F5;
+    padding: 55px 0;
+}
+
+.weather-card {
+    background: white;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.weather-heading {
+    max-width: 380px;
+}
+
+.weather-heading h2 {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.weather-info {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.weather-temperature {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #EA0029;
+}
+
+.weather-details h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.weather-details p {
+    margin-bottom: 5px;
+    color: #6B7280;
+}
+
+.weather-source {
+    width: 100%;
+    margin: 0;
+    font-size: 0.85rem;
+    color: #6B7280;
+}
+
+.weather-source a {
+    color: #A50034;
+}
+
+.weather-error {
+    color: #A50034;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .weather-card {
+        padding: 25px;
+    }
+
+    .weather-temperature {
+        font-size: 2.8rem;
+    }
+}
+
+
+/* =========================================
+   THE HIVE - FINAL RESPONSIVE IMPROVEMENTS
+========================================= */
+
+/* Prevent unwanted horizontal scrolling */
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Make images responsive */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Tablet and mobile improvements */
+@media (max-width: 768px) {
+
+    /* Header */
+    .site-header {
+        padding: 14px 0;
+    }
+
+    .hive-logo {
+        width: 45px;
+        height: 45px;
+        font-size: 24px;
+    }
+
+    .hive-name strong {
+        font-size: 19px;
+    }
+
+    /* Navigation */
+    .campus-navbar {
+        padding: 10px 15px;
+    }
+
+    .campus-navbar .navbar-nav {
+        gap: 5px;
+        padding: 12px 0;
+    }
+
+    .campus-navbar .nav-link {
+        display: block;
+        padding: 12px 15px !important;
+    }
+
+    /* Homepage hero */
+    .hero-section {
+        min-height: auto;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding: 65px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(36px, 8vw, 46px);
+        letter-spacing: -1px;
+    }
+
+    .hero-content > p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-btn-primary,
+    .hero-btn-secondary {
+        width: 100%;
+        text-align: center;
+        padding: 15px;
+    }
+
+    /* Feature cards */
+    .feature-card {
+        min-height: auto;
+        padding: 24px;
+    }
+
+    .feature-card p {
+        min-height: auto;
+    }
+
+    /* Weather card */
+    .weather-card {
+        padding: 22px;
+        gap: 20px;
+    }
+
+    .weather-info {
+        width: 100%;
+        gap: 15px;
+    }
+
+    .weather-temperature {
+        font-size: 2.7rem;
+    }
+
+    /* Events banner */
+    .events-banner {
+        padding: 60px 15px;
+    }
+
+    /* Footer */
+    .site-footer p {
+        line-height: 2;
+    }
+
+    .site-footer a {
+        display: inline-block;
+        margin: 4px;
+    }
+}
+
+/* Smaller mobile screens */
+@media (max-width: 480px) {
+
+    .hive-name strong {
+        font-size: 17px;
+    }
+
+    .hive-name small {
+        font-size: 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .section-padding {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .weather-temperature {
+        font-size: 2.3rem;
+    }
+
+    .weather-card {
+        padding: 18px;
+    }
+}
+
+/* Improve keyboard accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #EA0029;
+    outline-offset: 4px;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
+    }
+}
