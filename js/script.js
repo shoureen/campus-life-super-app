@@ -311,3 +311,102 @@ if (questionForm) {
     });
 
 }
+
+// =====================================
+// LIVE CAMPUS WEATHER - OPEN-METEO API
+// =====================================
+
+// Get the weather information container
+const weatherInfo = document.getElementById("weatherInfo");
+const weatherError = document.getElementById("weatherError");
+
+// Load weather only on pages containing the weather section
+if (weatherInfo) {
+
+    // University of Lynchburg approximate coordinates
+    const latitude = 37.3995;
+    const longitude = -79.1905;
+
+    // Open-Meteo weather API URL
+    const weatherURL =
+        `https://api.open-meteo.com/v1/forecast?latitude=${latitude}` +
+        `&longitude=${longitude}` +
+        `&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m` +
+        `&temperature_unit=fahrenheit` +
+        `&wind_speed_unit=mph` +
+        `&timezone=America%2FNew_York`;
+
+    // Convert weather codes into readable descriptions
+    function getWeatherDescription(code) {
+
+        const weatherConditions = {
+            0: "Clear sky",
+            1: "Mainly clear",
+            2: "Partly cloudy",
+            3: "Overcast",
+            45: "Foggy",
+            48: "Freezing fog",
+            51: "Light drizzle",
+            53: "Moderate drizzle",
+            55: "Heavy drizzle",
+            61: "Light rain",
+            63: "Moderate rain",
+            65: "Heavy rain",
+            71: "Light snow",
+            73: "Moderate snow",
+            75: "Heavy snow",
+            80: "Rain showers",
+            81: "Moderate rain showers",
+            82: "Heavy rain showers",
+            95: "Thunderstorm",
+            96: "Thunderstorm with hail",
+            99: "Severe thunderstorm"
+        };
+
+        return weatherConditions[code] || "Weather conditions unavailable";
+    }
+
+    // Retrieve current weather from the API
+    async function getCampusWeather() {
+
+        try {
+
+            const response = await fetch(weatherURL);
+
+            if (!response.ok) {
+                throw new Error("Weather request failed.");
+            }
+
+            const data = await response.json();
+
+            const current = data.current;
+
+            // Display current weather information
+            weatherInfo.innerHTML = `
+                <div class="weather-temperature">
+                    ${Math.round(current.temperature_2m)}°F
+                </div>
+
+                <div class="weather-details">
+                    <h3>${getWeatherDescription(current.weather_code)}</h3>
+                    <p>Feels like: ${Math.round(current.apparent_temperature)}°F</p>
+                    <p>Humidity: ${current.relative_humidity_2m}%</p>
+                    <p>Wind: ${Math.round(current.wind_speed_10m)} mph</p>
+                </div>
+            `;
+
+            weatherError.hidden = true;
+
+        } catch (error) {
+
+            console.error("Unable to load campus weather:", error);
+
+            weatherInfo.innerHTML = "";
+            weatherError.hidden = false;
+
+        }
+    }
+
+    // Load weather when the page opens
+    getCampusWeather();
+}

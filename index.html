@@ -45,7 +45,7 @@
         <div class="collapse navbar-collapse" id="mainNavigation">
             <ul class="navbar-nav mx-auto">
                 <li class="nav-item">
-                    <a class="nav-link" href="index.html">Home</a>
+                   <a class="nav-link active" href="index.html" aria-current="page">Home</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="events.html">Campus Events</a>
@@ -109,6 +109,34 @@
     </div>
 </section>
 
+<!-- LIVE CAMPUS WEATHER -->
+<section class="weather-section">
+    <div class="container">
+        <div class="weather-card">
+            <div class="weather-heading">
+                <p class="eyebrow">LIVE CAMPUS UPDATE</p>
+                <h2>Campus Weather</h2>
+                <p>Check the current weather before heading out around campus.</p>
+            </div>
+
+            <div id="weatherInfo" class="weather-info" aria-live="polite">
+                <p>Loading current weather...</p>
+            </div>
+
+            <p id="weatherError" class="weather-error" role="status" hidden>
+                Weather information is temporarily unavailable.
+            </p>
+
+            <p class="weather-source">
+                Weather data provided by
+                <a href="https://open-meteo.com/"
+                   target="_blank" rel="noopener">
+                    Open-Meteo
+                </a>.
+            </p>
+        </div>
+    </div>
+</section>
 
         <!-- QUICK LINKS -->
         <section class="container section-padding">
@@ -198,10 +226,6 @@
 
     <!-- Our JavaScript -->
     <script src="js/script.js"></script>
- <div class="container text-center my-5">
-    <a href="index.html" class="btn btn-primary btn-lg">
-        ← Back to Home
-    </a>
-</div>
+  
 </body>
 </html>
