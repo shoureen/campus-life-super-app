@@ -32,7 +32,8 @@
 </header>
 
 <!-- NAVIGATION -->
-<nav class="navbar navbar-expand-lg navbar-light campus-navbar">
+<nav class="navbar navbar-expand-lg navbar-light campus-navbar"
+     aria-label="Main navigation">
     <div class="container">
         <button class="navbar-toggler" type="button"
                 data-bs-toggle="collapse"
@@ -49,7 +50,11 @@
                     <a class="nav-link" href="index.html">Home</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link active" href="events.html">Campus Events</a>
+                  <!-- EVENTS PAGE BANNER --> 
+                   <main></main> 
+                   <a class="nav-link active" href="events.html" aria-current="page">
+    Campus Events
+</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="dining.html">Dining</a>
@@ -85,12 +90,14 @@
 
 
     <!-- Events Section -->
-    <section class="section-padding" id="upcoming-events">
+    <section class="section-padding"
+         id="upcoming-events"
+         aria-labelledby="events-heading">
         <div class="container">
 
             <div class="section-heading">
                 <p class="eyebrow">GET INVOLVED</p>
-                <h2>Campus Events</h2>
+               <h2 id="events-heading">Campus Events</h2>
                 <p>Find something exciting to do around campus.</p>
             </div>
 
@@ -102,7 +109,9 @@
                         Filter events by category
                     </label>
 
-                    <select id="eventFilter" class="form-select">
+                    <select id="eventFilter"
+        class="form-select"
+        aria-controls="eventList">
                         <option value="all">All Events</option>
                         <option value="social">Social</option>
                         <option value="academic">Academic</option>
@@ -217,7 +226,7 @@
 
         </div>
     </section>
-
+</main>
     <!-- Footer -->
     <footer class="site-footer">
         <div class="container">
