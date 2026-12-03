@@ -30,7 +30,8 @@
 </header>
 
 <!-- NAVIGATION -->
-<nav class="navbar navbar-expand-lg navbar-light campus-navbar">
+<nav class="navbar navbar-expand-lg navbar-light campus-navbar"
+     aria-label="Main navigation">
     <div class="container">
         <button class="navbar-toggler" type="button"
                 data-bs-toggle="collapse"
@@ -50,7 +51,9 @@
                     <a class="nav-link" href="events.html">Campus Events</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="dining.html">Dining</a>
+                   <a class="nav-link active" href="dining.html" aria-current="page">
+    Dining
+</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="map.html">Campus Map</a>
@@ -62,7 +65,7 @@
         </div>
     </div>
 </nav>
-
+<main></main>
     <!-- Hero -->
     <section class="hero-section">
         <div class="container hero-content">
@@ -83,13 +86,15 @@
     </section>
 
     <!-- Dining Locations -->
-    <section class="section-padding" id="dining-locations">
+    <section class="section-padding"
+         id="dining-locations"
+         aria-labelledby="dining-heading">
 
         <div class="container">
 
             <div class="section-heading">
-                <p class="eyebrow">CAMPUS FOOD GUIDE</p>
-                <h2>Where Can You Eat?</h2>
+                <p class="eyebrow">CAMPUS FOOD<h2 id="dining-heading">Where Can You Eat?</h2> GUIDE</p>
+                
                 <p>Explore dining locations around campus.</p>
             </div>
 
@@ -257,6 +262,16 @@
 
         </div>
     </section>
+        <div class="container text-center my-5">
+        <a href="index.html" class="btn btn-primary btn-lg">
+            ← Back to Home
+        </a>
+    </div>
+
+</main>
+
+<footer class="site-footer">
+</main>
 
     <!-- Footer -->
     <footer class="site-footer">
@@ -271,10 +286,6 @@
 
     <script src="js/script.js"></script>
 
-    <div class="container text-center my-5">
-    <a href="index.html" class="btn btn-primary btn-lg">
-        ← Back to Home
-    </a>
-</div>
+    
 </body>
 </html>
