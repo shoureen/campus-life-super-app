@@ -31,7 +31,8 @@
 </header>
 
 <!-- NAVIGATION -->
-<nav class="navbar navbar-expand-lg navbar-light campus-navbar">
+<nav class="navbar navbar-expand-lg navbar-light campus-navbar"
+     aria-label="Main navigation">
     <div class="container">
         <button class="navbar-toggler" type="button"
                 data-bs-toggle="collapse"
@@ -119,9 +120,10 @@
                 <p>Check the current weather before heading out around campus.</p>
             </div>
 
-            <div id="weatherInfo" class="weather-info" aria-live="polite">
-                <p>Loading current weather...</p>
-            </div>
+            <div id="weatherInfo" class="weather-info"
+     aria-live="polite" aria-atomic="true">
+    <p role="status">Loading current weather...</p>
+</div>
 
             <p id="weatherError" class="weather-error" role="status" hidden>
                 Weather information is temporarily unavailable.
@@ -138,12 +140,12 @@
     </div>
 </section>
 
-        <!-- QUICK LINKS -->
-        <section class="container section-padding">
+        <section class="container section-padding"
+         aria-labelledby="quick-links-heading">
 
-            <div class="section-heading">
-                <p class="eyebrow">EXPLORE CAMPUS</p>
-                <h2>Everything at Your Fingertips</h2>
+    <div class="section-heading">
+        <p class="eyebrow">EXPLORE CAMPUS</p>
+        <h2 id="quick-links-heading">Everything at Your Fingertips</h2>
                 <p>Find campus information without searching multiple websites.</p>
             </div>
 
