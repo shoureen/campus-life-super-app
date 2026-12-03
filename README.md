@@ -93,6 +93,13 @@ The project uses Bootstrap through its CDN and Leaflet for the interactive map. 
 - Added accessible labels to navigation and form controls.
 - Included responsive CSS for desktop, tablet, and mobile screens.
 - Tested navigation and interactive features across the website.
+
+## Future Improvements
+
+- Add user accounts and personalized student profiles.
+- Include real-time campus event updates.
+- Add interactive campus navigation with verified building locations.
+- Expand campus dining information and meal plan details.
 ---
 
 *THE HIVE — One community. Endless possibilities.* 🐝
